@@ -1,0 +1,44 @@
+/* ගහ තියෙන තැන */
+.tree {
+    position: relative;
+    width: 300px;
+    height: 350px; /* උස ටිකක් වැඩි කළා */
+    margin: 0 auto;
+}
+
+/* ගහේ කඳ (Natural Trunk) */
+.trunk {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 140px;
+    /* ලී වල පෙනුම එන්න පාට කිහිපයක් (Gradient) දැම්මා */
+    background: linear-gradient(to right, #4a2f1d, #704214, #4a2f1d);
+    /* යටින් මහතට සහ උඩින් හීනියට හැඩය හදන්න */
+    clip-path: polygon(30% 0, 70% 0, 100% 100%, 0% 100%);
+    border-radius: 5px;
+    box-shadow: 2px 5px 10px rgba(0,0,0,0.3);
+}
+
+/* පොඩි Hearts ටික */
+.heart {
+    position: absolute;
+    font-size: 1.2rem;
+    transition: all 0.5s ease;
+    /* Hearts ටික ගැහෙනවා වගේ පේන්න ඇනිමේෂන් එකක් */
+    animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.15); }
+}
+
+/* Timer එකේ පෙනුම (ඔයාට ඕන නම් විතරක් දාගන්න) */
+.timer {
+    text-align: center;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
